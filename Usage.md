@@ -8,9 +8,9 @@ After the file name has been cleaned up, it is sent to [OMDb](http://www.omdbapi
 
 Once all IMDb ID's for the movie files in that folder have been stored it is displayed on a table in the GUI. The user can choose how to display the data:
 
-- display **all **movies
-- display only movies **with **subtitles
-- display only movie **without **subtitles
+- display **all** movies
+- display only movies **with** subtitles
+- display only movie **without** subtitles
 
 Simply by clicking on one or more entries and then **Remove entry** removes it from the database.
 Clicking **Clear database** obviously deletes the whole database. 
