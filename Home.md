@@ -1,6 +1,6 @@
 # Home
 
-####Welcome to the SubCrawl wiki!
+### Welcome to the SubCrawl wiki!
 
 The goal of this wiki is to document as much of the code as possible to ease newjoiners in understand the code base. Also, we will highlight the vision and goal of the project towards which we will strive.
 
