@@ -26,4 +26,4 @@ The vision towards which we should strive and towards which we should build is a
 
 ## Sharing
 
-- The user will download the application from a **website **which will host the **installer file**
+- The user will download the application from a **website** which will host the **installer file**
